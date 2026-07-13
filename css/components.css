@@ -1,0 +1,193 @@
+/* === PRELOADER === */
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-void);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.preloader.hidden {
+  opacity: 0;
+  transform: scale(0.98);
+  pointer-events: none;
+}
+
+.preloader__inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.preloader__monogram {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 15vw, 12rem);
+  color: var(--accent-cyan);
+  line-height: 1;
+  letter-spacing: 0.05em;
+  text-shadow: var(--glow-cyan);
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+.preloader__bar-track {
+  width: 200px;
+  height: 2px;
+  background: var(--border-subtle);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.preloader__bar-fill {
+  height: 100%;
+  background: var(--accent-cyan);
+  width: 0%;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 8px var(--accent-cyan);
+}
+
+.preloader__label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  letter-spacing: 0.3em;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { text-shadow: 0 0 20px rgba(0, 229, 255, 0.3); }
+  50%      { text-shadow: 0 0 60px rgba(0, 229, 255, 0.6), 0 0 100px rgba(0, 229, 255, 0.2); }
+}
+
+/* === NAVIGATION === */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.5rem 0;
+  transition: background var(--duration-base) var(--ease-smooth),
+              backdrop-filter var(--duration-base) var(--ease-smooth);
+}
+
+.nav.scrolled {
+  background: rgba(4, 5, 13, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav__logo {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--accent-cyan);
+  letter-spacing: 0.05em;
+  text-shadow: var(--glow-cyan);
+  transition: text-shadow var(--duration-base) ease;
+}
+
+.nav__logo:hover {
+  text-shadow: 0 0 30px rgba(0, 229, 255, 0.6);
+}
+
+.nav__chapters {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav__dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-dim);
+  border: 1px solid transparent;
+  transition: all var(--duration-base) var(--ease-smooth);
+  cursor: pointer;
+}
+
+.nav__dot:hover,
+.nav__dot.active {
+  background: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+  box-shadow: var(--glow-cyan);
+  transform: scale(1.4);
+}
+
+.nav__dot::after {
+  content: attr(data-label);
+  position: absolute;
+  right: calc(100% + 0.75rem);
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  letter-spacing: 0.1em;
+  transition: opacity 0.2s ease;
+}
+
+.nav__dot:hover::after {
+  opacity: 1;
+}
+
+/* === CUSTOM CURSOR === */
+* { cursor: none !important; }
+
+.cursor {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--accent-cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s var(--ease-smooth),
+              height 0.3s var(--ease-smooth),
+              border-color 0.3s ease,
+              background 0.3s ease;
+  mix-blend-mode: difference;
+}
+
+.cursor.expanded {
+  width: 64px;
+  height: 64px;
+  border-color: var(--accent-purple);
+  background: rgba(155, 92, 246, 0.1);
+}
+
+.cursor.on-card {
+  width: 80px;
+  height: 80px;
+  border-color: var(--accent-purple);
+  background: rgba(155, 92, 246, 0.08);
+}
+
+.cursor-dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: var(--accent-cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+}

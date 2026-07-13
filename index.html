@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maruf Khan — AI Systems Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/animations.css">
+</head>
+<body>
+  <div id="preloader" class="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__monogram">MK</div>
+      <div class="preloader__bar-track">
+        <div class="preloader__bar-fill" id="preloader-bar"></div>
+      </div>
+      <div class="preloader__label">INITIALIZING</div>
+    </div>
+  </div>
+
+  <nav id="nav" class="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo">MK</a>
+      <div class="nav__chapters">
+        <a href="#hero" class="nav__dot" data-label="Home" aria-label="Home"></a>
+        <a href="#chapter-transition" class="nav__dot" data-label="Journey" aria-label="Journey"></a>
+        <a href="#chapter-statement" class="nav__dot" data-label="Mission" aria-label="Mission"></a>
+        <a href="#chapter-grind" class="nav__dot" data-label="The Grind" aria-label="The Grind"></a>
+        <a href="#chapter-research" class="nav__dot" data-label="Research" aria-label="Research"></a>
+        <a href="#chapter-projects" class="nav__dot" data-label="Projects" aria-label="Projects"></a>
+        <a href="#chapter-contact" class="nav__dot" data-label="Contact" aria-label="Contact"></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="hero" class="section chapter">
+      <canvas id="hero-canvas" class="hero__canvas"></canvas>
+
+      <div class="hero__content">
+        <div class="hero__monogram">MK</div>
+
+        <div class="hero__name-block">
+          <h1 class="hero__name">
+            <span class="hero__name-line" data-text="MARUF">MARUF</span>
+            <span class="hero__name-line" data-text="KHAN">KHAN</span>
+          </h1>
+          <p class="hero__tagline">
+            <span class="hero__tag">Full-Stack Developer</span>
+            <span class="hero__tag-sep">·</span>
+            <span class="hero__tag">AI Systems Builder</span>
+            <span class="hero__tag-sep">·</span>
+            <span class="hero__tag">Researcher</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="hero__card-stat">
+        <div class="hero__card-label">CURRENTLY</div>
+        <div class="hero__card-value">IIUC · 7th SEM</div>
+        <div class="hero__card-sub">CHITTAGONG, BD</div>
+      </div>
+
+      <div class="hero__scroll-hint">
+        <span>SCROLL TO BEGIN</span>
+        <span class="hero__scroll-arrow">↓</span>
+      </div>
+
+      <div class="hero__bottom-glow"></div>
+    </section>
+
+    <section id="chapter-transition" class="section chapter">
+      <div class="transition__curtain transition__curtain--left"></div>
+      <div class="transition__curtain transition__curtain--right"></div>
+
+      <div class="transition__marquee-wrap transition__marquee-wrap--top">
+        <div class="transition__marquee" id="marquee-1">
+          <span>FULL-STACK DEVELOPER · AI SYSTEMS BUILDER · 575+ CF PROBLEMS · CTG, BANGLADESH · </span>
+        </div>
+      </div>
+      <div class="transition__marquee-wrap transition__marquee-wrap--bottom">
+        <div class="transition__marquee transition__marquee--reverse" id="marquee-2">
+          <span>MERN STACK · HERMES ORCHESTRATION · IIUC 7th SEMESTER · RESEARCH · EMNLP 2026 · </span>
+        </div>
+      </div>
+
+      <div class="transition__frame">
+        <div class="transition__frame-inner">
+          <div class="transition__initials">MK</div>
+          <div class="transition__year">2025</div>
+        </div>
+
+        <svg class="transition__sig-svg" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="sig-path" d="M 20 180 Q 80 20 150 100 Q 220 180 280 30"
+                stroke="#00E5FF" stroke-width="3" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="chapter-statement" class="section chapter">
+      <div class="statement__bg-lines"></div>
+
+      <div class="statement__content container">
+        <div class="statement__label">[ MISSION STATEMENT ]</div>
+
+        <div class="statement__text">
+          <div class="statement__line">
+            <span class="word">BUILDING</span>
+            <span class="word accent-cyan">AI</span>
+            <span class="word accent-cyan">SYSTEMS</span>
+          </div>
+          <div class="statement__line">
+            <span class="word">THAT</span>
+            <span class="word accent-cyan">THINK.</span>
+          </div>
+          <div class="statement__line">
+            <span class="word">CODE</span>
+            <span class="word">THAT</span>
+            <span class="word accent-green">SHIPS.</span>
+          </div>
+          <div class="statement__line">
+            <span class="word">RESEARCH</span>
+            <span class="word">THAT</span>
+          </div>
+          <div class="statement__line">
+            <span class="word accent-purple">MATTERS.</span>
+          </div>
+        </div>
+
+        <div class="statement__sub">
+          <span>from CTG to the frontier</span>
+          <span class="statement__dash">—</span>
+          <span>Maruf Khan, 2025</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter-grind" class="section chapter">
+      <div class="grind__container container">
+
+        <div class="grind__chapter-label">
+          <span class="grind__num">02</span>
+          <span class="grind__name">THE GRIND</span>
+        </div>
+
+        <div class="grind__card grind__card--xl grind__card--green" id="stat-problems">
+          <div class="grind__card-value" id="counter-problems">0</div>
+          <div class="grind__card-label">CODEFORCES PROBLEMS</div>
+          <div class="grind__card-sub">575+ solved across all difficulties</div>
+        </div>
+
+        <div class="grind__card grind__card--md grind__card--cyan" id="stat-semesters">
+          <div class="grind__card-value">7</div>
+          <div class="grind__card-label">SEMESTERS</div>
+          <div class="grind__card-sub">IIUC — CSE</div>
+        </div>
+
+        <div class="grind__card grind__card--sm grind__card--coral" id="stat-esports">
+          <div class="grind__card-value">↑ TOP</div>
+          <div class="grind__card-label">PUBG ESPORTS</div>
+          <div class="grind__card-sub">National Level · Bangladesh</div>
+        </div>
+
+        <div class="grind__card grind__card--sm grind__card--dim" id="stat-start">
+          <div class="grind__card-value">2018</div>
+          <div class="grind__card-label">ORIGIN YEAR</div>
+          <div class="grind__card-sub">Started coding · CTG</div>
+        </div>
+
+        <div class="grind__card grind__card--md grind__card--purple" id="stat-cgpa">
+          <div class="grind__card-value">3.3</div>
+          <div class="grind__card-label">CGPA</div>
+          <div class="grind__card-sub">7th Semester Running</div>
+        </div>
+
+        <div class="grind__quote">
+          <p>"It doesn't matter where you start,<br>it's <strong>how</strong> you progress from there."</p>
+          <span class="grind__quote-attr">— Maruf Khan</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter-builder" class="section chapter"></section>
+
+    <section id="chapter-research" class="section chapter">
+      <div class="research__bg-glow"></div>
+
+      <div class="research__content container">
+
+        <div class="research__chapter-label">
+          <span class="research__num">03</span>
+          <span class="research__name">THE RESEARCHER</span>
+        </div>
+
+        <div class="research__hero">
+          <h2 class="research__project-name">MultiBanFakeDetect</h2>
+          <p class="research__sub">Multimodal Bangla Fake News Detection · IIUC Research</p>
+        </div>
+
+        <div class="research__arch">
+
+          <div class="research__arch-node research__arch-node--text">
+            <div class="research__node-icon">T</div>
+            <div class="research__node-label">BanglaBERT-Large</div>
+            <div class="research__node-detail">1024-dim text embeddings</div>
+          </div>
+
+          <div class="research__arch-arrows">
+            <div class="research__arrow research__arrow--1"></div>
+            <div class="research__arrow research__arrow--2"></div>
+          </div>
+
+          <div class="research__arch-fusion">
+            <div class="research__fusion-label">CMAF</div>
+            <div class="research__fusion-sub">Cross-Modal Attention Fusion</div>
+            <div class="research__fusion-detail">W_t projection 1024→768</div>
+          </div>
+
+          <div class="research__arch-arrow-out">→</div>
+
+          <div class="research__arch-output">
+            <div class="research__output-label">TERNARY</div>
+            <div class="research__output-classes">
+              <span class="output-real">REAL</span>
+              <span class="output-fake">HUMAN FAKE</span>
+              <span class="output-llm">LLM FAKE</span>
+            </div>
+          </div>
+
+          <div class="research__arch-node research__arch-node--image">
+            <div class="research__node-icon">V</div>
+            <div class="research__node-label">ViT-B/16</div>
+            <div class="research__node-detail">Visual Transformer</div>
+          </div>
+
+        </div>
+
+        <div class="research__target">
+          <span class="research__target-label">TARGET</span>
+          <span class="research__target-value">EMNLP 2026 FINDINGS</span>
+          <span class="research__target-also">→ ACL 2027</span>
+        </div>
+
+        <div class="research__pills">
+          <span class="pill pill--purple">BanglaBERT-Large</span>
+          <span class="pill pill--purple">ViT-B/16</span>
+          <span class="pill pill--cyan">PyTorch</span>
+          <span class="pill pill--cyan">CMAF Fusion</span>
+          <span class="pill pill--green">Integrated Gradients</span>
+          <span class="pill pill--green">Macro-F1 &gt;0.90</span>
+          <span class="pill pill--gold">EMNLP 2026</span>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="chapter-projects" class="section chapter">
+      <div class="projects__content container">
+
+        <div class="projects__header">
+          <div>
+            <div class="projects__label">PROJECTS</div>
+            <div class="projects__title">HALL OF<br><span class="projects__title--accent">BUILDS</span></div>
+          </div>
+          <p class="projects__desc">AI systems, full-stack products, and research tooling — each built to solve something real.</p>
+        </div>
+
+        <div class="projects__grid">
+
+          <div class="project-card" data-accent="cyan">
+            <div class="project-card__top">
+              <span class="project-card__category">AI ORCHESTRATION</span>
+              <span class="project-card__status project-card__status--active">● ACTIVE</span>
+            </div>
+            <h3 class="project-card__name">HERMES</h3>
+            <p class="project-card__desc">Self-hosted multi-profile AI orchestration system. 7 profiles. Multi-platform. Runs on a KVM2 VPS with OpenRouter routing.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenRouter</span>
+              <span class="tech-tag">LangGraph</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Telegram Bot</span>
+            </div>
+            <div class="project-card__year">2025</div>
+          </div>
+
+          <div class="project-card" data-accent="purple">
+            <div class="project-card__top">
+              <span class="project-card__category">NLP RESEARCH</span>
+              <span class="project-card__status project-card__status--progress">◐ IN PROGRESS</span>
+            </div>
+            <h3 class="project-card__name">MultiBanFakeDetect</h3>
+            <p class="project-card__desc">Multimodal Bangla fake news detection. Ternary classification with BanglaBERT-Large + ViT-B/16 + CMAF fusion. Target: EMNLP 2026.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">BanglaBERT</span>
+              <span class="tech-tag">ViT-B/16</span>
+              <span class="tech-tag">Integrated Gradients</span>
+            </div>
+            <div class="project-card__year">2025</div>
+          </div>
+
+          <div class="project-card" data-accent="coral">
+            <div class="project-card__top">
+              <span class="project-card__category">AI AGENCY · CLIENT</span>
+              <span class="project-card__status project-card__status--live">✓ LIVE</span>
+            </div>
+            <h3 class="project-card__name">IronDhakar Pipeline</h3>
+            <p class="project-card__desc">Full social media content pipeline for a Bangladeshi fitness brand. Automated AI content generation, scheduling, and publishing.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+            <div class="project-card__year">2025</div>
+          </div>
+
+          <div class="project-card" data-accent="green">
+            <div class="project-card__top">
+              <span class="project-card__category">FULL STACK</span>
+              <span class="project-card__status project-card__status--built">✓ BUILT</span>
+            </div>
+            <h3 class="project-card__name">IIUC Connect</h3>
+            <p class="project-card__desc">Alumni networking platform for IIUC. Multi-agent Flask system with AI-powered recommendations and connection matching.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Multi-Agent AI</span>
+            </div>
+            <div class="project-card__year">2024</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="chapter-contact" class="section chapter">
+      <div class="contact__glow"></div>
+
+      <div class="contact__content container">
+
+        <div class="contact__statement">
+          <div class="contact__statement-line">
+            <span class="contact__word--white">ALWAYS</span>
+            <span class="contact__word--cyan">BUILDING.</span>
+          </div>
+        </div>
+
+        <div class="contact__name-block">
+          <div class="contact__name">Maruf Khan</div>
+          <div class="contact__location">Chittagong, Bangladesh · 2025</div>
+        </div>
+
+        <div class="contact__cta">
+          <a href="mailto:maruf@example.com" class="contact__btn">
+            OPEN FOR OPPORTUNITIES <span class="contact__btn-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="contact__links-grid">
+
+          <div class="contact__col">
+            <div class="contact__col-label">CHAPTERS</div>
+            <nav class="contact__nav">
+              <a href="#hero" class="contact__nav-link">Home</a>
+              <a href="#chapter-grind" class="contact__nav-link">The Grind</a>
+              <a href="#chapter-research" class="contact__nav-link">Research</a>
+              <a href="#chapter-projects" class="contact__nav-link">Projects</a>
+            </nav>
+          </div>
+
+          <div class="contact__col">
+            <div class="contact__col-label">FIND ME</div>
+            <nav class="contact__nav">
+              <a href="https://github.com" target="_blank" class="contact__nav-link">GitHub ↗</a>
+              <a href="https://linkedin.com" target="_blank" class="contact__nav-link">LinkedIn ↗</a>
+              <a href="https://codeforces.com" target="_blank" class="contact__nav-link">Codeforces ↗</a>
+              <a href="mailto:maruf@example.com" class="contact__nav-link">Email ↗</a>
+            </nav>
+          </div>
+
+          <div class="contact__col">
+            <div class="contact__col-label">BUILT WITH</div>
+            <nav class="contact__nav">
+              <span class="contact__nav-link contact__nav-link--dim">React · Node.js</span>
+              <span class="contact__nav-link contact__nav-link--dim">Python · PyTorch</span>
+              <span class="contact__nav-link contact__nav-link--dim">GSAP · Three.js</span>
+              <span class="contact__nav-link contact__nav-link--dim">Hermes AI System</span>
+            </nav>
+          </div>
+
+        </div>
+
+        <div class="contact__bottom">
+          <span>© 2025 Maruf Khan. All rights reserved.</span>
+          <span class="contact__bottom-loc">CTG, Bangladesh · Built by Hermes</span>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-dot" class="cursor-dot"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="/js/cursor.js"></script>
+  <script src="/js/hero.js"></script>
+  <script src="/js/marquee.js"></script>
+  <script src="/js/scroll.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
